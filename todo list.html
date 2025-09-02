@@ -1,0 +1,103 @@
+<!-- <input id="required"> 
+<button onclick="Add()">Add</button>
+<ul id="list element">
+    <li>
+        Hello
+        <button onclick="deleteitem(event)">delete</button>
+    </li>
+</ul>
+
+<script>
+     var listcontent = document.getElementById("list element")
+     var inputcontent = document.getElementById("required") 
+
+     function Add(){
+        var listitem = document.createElement("li")
+        listitem.innerHTML= inputcontent.value+"<button onclick='deleteitem(event)'>delete</button>"
+        listcontent.append(listitem)
+
+     }
+     
+     function deleteitem(event){ 
+                 
+        event.target.parentElement.remove()
+     }
+</script> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo list</title>
+</head>
+<body>
+    <input id="required"> 
+<button onclick="Add()">Add</button>
+<ul id="list element">
+    <li>
+        Hello
+        <button onclick="deleteitem(event)">delete</button>
+    </li>
+</ul>
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+  
+    #required {
+      padding: 8px;
+      width: 200px;
+      margin-right: 10px;
+    }
+  
+    button {
+      padding: 8px 12px;
+      margin-left: 5px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  
+    button:hover {
+      background-color: #45a049;
+    }
+  
+    #list\ element {
+      margin-top: 20px;
+      list-style-type: none;
+      padding: 0;
+    }
+  
+    #list\ element li {
+      background-color: #f9f9f9;
+      margin-bottom: 10px;
+      padding: 10px;
+      border-radius: 5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+  </style>
+<script>
+     var listcontent = document.getElementById("list element")
+     var inputcontent = document.getElementById("required") 
+
+     function Add(){
+        var listitem = document.createElement("li")
+        listitem.innerHTML= inputcontent.value+"<button onclick='deleteitem(event)'>delete</button>"
+        listcontent.append(listitem)
+
+     }
+     
+     function deleteitem(event){ 
+                 
+        event.target.parentElement.remove()
+     }
+</script>
+</body>
+</html>
